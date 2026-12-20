@@ -24,4 +24,4 @@ Data is stored in a local SQLite database **without encryption**. It's not secur
 
 ## About
 
-My first serious project. I am so happy and proud to finally publish it.
+My first serious project. I am so happy and proud to finally publish it :3
